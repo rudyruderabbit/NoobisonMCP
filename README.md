@@ -32,7 +32,7 @@ You need to compile the server code into an `.exe` file so your computer can run
 2. Open your computer's terminal (Command Prompt or PowerShell).
 3. Clone (download) this repository to your computer:
    ```bash
-   git clone https://github.com/your-username/NoobisonMCP.git
+   git clone https://github.com/rudyruderabbit/NoobisonMCP.git
    ```
 4. Move inside the downloaded folder:
    ```bash
