@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "NoobisonMCP",
+	"Description": "MCP server bridge for AI coding agents. Exposes editor functionality via a local HTTP API for the NoobisonMCP Go server.",
+	"Category": "Editor",
+	"CreatedBy": "NoobisonMCP project",
+	"CreatedByURL": "https://github.com/remiphilippe/NoobisonMCP",
+	"DocsURL": "https://github.com/remiphilippe/NoobisonMCP/tree/main/plugin",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Plugins": [
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "ProceduralMeshComponent", "Enabled": true },
+		{ "Name": "PCG", "Enabled": true },
+		{ "Name": "GameplayAbilities", "Enabled": true },
+		{ "Name": "Niagara", "Enabled": true }
+	],
+	"Modules": [
+		{
+			"Name": "NoobisonMCP",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		},
+		{
+			"Name": "NoobisonMCPTests",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	]
+}
